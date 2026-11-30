@@ -2,3 +2,6 @@ allowBuilds:
   esbuild: true
 
 autoDedupe: true
+
+lockfile:
+  includeResolutionSettings: true
