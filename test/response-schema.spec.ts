@@ -13,6 +13,7 @@ import {
 describe('response schema', () => {
   describe('does not fail on empty response schema (204)', () => {
     let app: FastifyInstance;
+
     beforeAll(async () => {
       app = Fastify();
       app.setValidatorCompiler(createValidatorCompiler());
@@ -103,6 +104,7 @@ describe('response schema', () => {
 
   describe('correctly processes response schema (string)', () => {
     let app: FastifyInstance;
+
     beforeAll(async () => {
       const REPLY_SCHEMA = z.string();
 
@@ -170,6 +172,7 @@ describe('response schema', () => {
 
   describe('correctly processes response schema (object)', () => {
     let app: FastifyInstance;
+
     beforeEach(async () => {
       const REPLY_SCHEMA = z.object({
         name: z.string(),
@@ -227,6 +230,7 @@ describe('response schema', () => {
 
   describe('correctly replaces date in stringified response', () => {
     let app: FastifyInstance;
+
     beforeAll(async () => {
       const REPLY_SCHEMA = z.object({
         createdAt: z.date(),
@@ -281,6 +285,7 @@ describe('response schema', () => {
 
   describe('should return a FST_ERR_INVALID_SCHEMA error when a non-zod schema is provided', () => {
     let app: FastifyInstance;
+
     beforeEach(async () => {
       app = Fastify();
       app.setValidatorCompiler(createValidatorCompiler());

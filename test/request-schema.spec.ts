@@ -8,6 +8,7 @@ import { createSerializerCompiler, createValidatorCompiler } from '../src/index.
 
 describe('response schema', () => {
   let app: FastifyInstance;
+
   beforeAll(async () => {
     const REQUEST_SCHEMA = z.object({
       name: z.string(),
@@ -128,6 +129,7 @@ describe('response schema', () => {
 
 describe('should return a FST_ERR_INVALID_SCHEMA error when a non-zod schema is provided', () => {
   let app: FastifyInstance;
+
   beforeAll(async () => {
     app = Fastify();
     app.setValidatorCompiler(createValidatorCompiler());
