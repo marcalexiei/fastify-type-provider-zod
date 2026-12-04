@@ -12,6 +12,7 @@ import {
 
 describe('response schema with custom error handler', () => {
   let app: FastifyInstance;
+
   beforeAll(async () => {
     const REQUEST_SCHEMA = z.object({
       name: z.string(),
