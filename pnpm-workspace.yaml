@@ -5,3 +5,7 @@ autoDedupe: true
 
 lockfile:
   includeResolutionSettings: true
+
+# The cooling-off period buys nothing against our own packages.
+minimumReleaseAgeExclude:
+  - '@marcalexiei/oxlint-config'

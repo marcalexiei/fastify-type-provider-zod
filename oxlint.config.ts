@@ -8,10 +8,6 @@ export default defineConfig({
     node: true,
   },
   extends: [baseConfig, typescriptConfig],
-  options: {
-    reportUnusedDisableDirectives: 'error',
-    typeAware: true,
-  },
   rules: {
     // A module exports next to what it defines, so its shape reads top to bottom.
     'import/exports-last': 'off',
