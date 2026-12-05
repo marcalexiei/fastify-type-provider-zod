@@ -28,7 +28,6 @@ export default defineConfig({
       ...(
         [
           ['tsconfig.bundler.json', 'green'],
-          ['tsconfig.node.json', 'magenta'],
           ['tsconfig.node16.json', 'white'],
         ] as const
       ).map<TestProjectConfiguration>(([it, color]) => ({
