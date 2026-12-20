@@ -8,4 +8,4 @@ lockfile:
 
 # The cooling-off period buys nothing against our own packages.
 minimumReleaseAgeExclude:
-  - '@marcalexiei/oxlint-config'
+  - '@marcalexiei/*'

@@ -11,10 +11,6 @@ export default defineConfig({
   options: {
     typeCheck: true,
   },
-  rules: {
-    // A module exports next to what it defines, so its shape reads top to bottom.
-    'import/exports-last': 'off',
-  },
   overrides: [
     {
       // The library supports both `zod` and `zod/mini`, so it only imports their shared core.

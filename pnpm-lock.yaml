@@ -209,8 +209,8 @@ importers:
         specifier: 1.1.0
         version: 1.1.0(oxfmt@0.55.0)
       '@marcalexiei/oxlint-config':
-        specifier: 1.13.2
-        version: 1.13.2(oxlint-tsgolint@7.0.2009)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
+        specifier: 1.13.3
+        version: 1.13.3(oxlint-tsgolint@7.0.2009)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))
       '@seriousme/openapi-schema-validator':
         specifier: 2.9.0
         version: 2.9.0
@@ -616,8 +616,8 @@ packages:
     peerDependencies:
       oxfmt: '>=0.41.0 <1'
 
-  '@marcalexiei/oxlint-config@1.13.2':
-    resolution: {integrity: sha512-VWKsRP3p7o5M/PX98ioOcxOHXKRdfe8anJI6dQoQ24VhZDkXAaa6ZBVf3ZGYrCqSCB+ctEMdeg0MRMBI/kjIcQ==}
+  '@marcalexiei/oxlint-config@1.13.3':
+    resolution: {integrity: sha512-y4mbAh1R7okfK0rJyV49znySQRAHPSrQw/yINLeWM6mwhTzsEtzGoxszOgu4Oxo88Y9zuqQxUg8VKItNl8pX+Q==}
     peerDependencies:
       oxlint: '>=1.96.0 <2'
       oxlint-tsgolint: '>=7.0.2008 <8'
@@ -2966,7 +2966,7 @@ snapshots:
     dependencies:
       oxfmt: 0.55.0
 
-  '@marcalexiei/oxlint-config@1.13.2(oxlint-tsgolint@7.0.2009)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))':
+  '@marcalexiei/oxlint-config@1.13.3(oxlint-tsgolint@7.0.2009)(oxlint@1.96.0(oxlint-tsgolint@7.0.2009))':
     dependencies:
       oxlint: 1.96.0(oxlint-tsgolint@7.0.2009)
     optionalDependencies:
