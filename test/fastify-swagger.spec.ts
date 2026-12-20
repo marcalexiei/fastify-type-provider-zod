@@ -13,7 +13,7 @@ import {
   createValidatorCompiler,
 } from '../src/index.ts';
 
-// oxlint-disable-next-line import/no-unassigned-import -- registers the custom matchers
+// registers the custom matchers
 import './_custom-openapi-schema-matchers.ts';
 
 function createOpenAPIDoc(
