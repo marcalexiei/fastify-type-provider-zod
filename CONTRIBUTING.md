@@ -28,3 +28,7 @@ pnpm run docs:lint
 ## Commit rules
 
 <https://marcalexiei.github.io/contribute/commit-rules.html>
+
+## Release
+
+<https://marcalexiei.github.io/contribute/release-changesets.html>
