@@ -70,7 +70,7 @@
     "@marcalexiei/oxlint-config": "1.13.3",
     "@seriousme/openapi-schema-validator": "2.9.0",
     "@types/node": "26.0.0",
-    "@vitest/coverage-v8": "4.1.9",
+    "@vitest/coverage-v8": "4.1.11",
     "fastify": "5.12.2",
     "fastify-plugin": "6.0.0",
     "openapi-types": "12.1.3",
@@ -81,7 +81,7 @@
     "unplugin-isolated-decl": "0.16.0",
     "vite": "8.1.7",
     "vitepress": "2.0.0-alpha.17",
-    "vitest": "4.1.9",
+    "vitest": "4.1.11",
     "zod": "4.4.3"
   },
   "peerDependencies": {
